@@ -285,7 +285,8 @@ namespace OsuOscVRC.Formatter
 
                 if (match == null)
                 {
-                    yield return normalized;
+                    // Earlier acronyms were already emitted and may have been hidden.
+                    yield return normalized[index..];
                     yield break;
                 }
 
